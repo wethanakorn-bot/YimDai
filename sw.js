@@ -1,4 +1,4 @@
-const scope=new URL(self.registration.scope),prefix='yimdai-',key=prefix+'2.3-'+scope.pathname;
+const scope=new URL(self.registration.scope),prefix='yimdai-',key=prefix+'2.4-'+scope.pathname;
 const files=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(p=>new URL(p,scope).href)
 self.addEventListener('install',e=>e.waitUntil((async()=>{let cache=await caches.open(key);await cache.addAll(files);await self.skipWaiting()})()))
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()))

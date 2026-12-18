@@ -1,10 +1,21 @@
 <!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#04755e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ยิ้มได้"><title>ยิ้มได้</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f9f6ee;color:#183b3a;font:18px/1.45 "Leelawadee UI",Tahoma,sans-serif}main{height:100vh;min-height:440px;max-height:860px;max-width:690px;padding:10px 13px 14px;display:flex;flex-direction:column;margin:auto}header,.row,button,a,.logo{display:flex;align-items:center;gap:8px}header,.row{justify-content:space-between}header{height:58px;margin-bottom:10px}.logo{font-size:26px;font-weight:bold}.logo svg{width:44px}svg{width:34px;height:auto;flex:none}time{font-weight:bold;font-size:24px;font-variant-numeric:tabular-nums}button,a,input,select{font:inherit;color:inherit;border:0;border-radius:16px;padding:10px;background:white;min-height:48px}button,a{font-weight:bold;justify-content:center;cursor:pointer;text-decoration:none;touch-action:manipulation}button:active,a:active{transform:scale(.96)}header button{background:#ece9e0}nav{display:grid;flex:1;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:12px}nav button{flex-direction:column;border-radius:26px;position:relative;padding:8px 2px;gap:3px;box-shadow:inset 0 -5px #0002;font-size:clamp(21px,5.8vw,30px)}nav svg{min-height:0;flex:1;width:76%;max-height:123px}.green,.blue,.purple,.red{color:white}.green{background:#04755e}.blue{background:#175db3}.orange{background:#ffab59;color:#462410}.purple{background:#7046ac}.yellow{background:#ffdb58;color:#3e300e}.red{background:#c52e41}.mark{position:absolute;right:7px;top:7px;background:white;color:#005537;border-radius:50%;width:34px}dialog{border:0;background:#faf8f0;color:inherit;border-radius:24px;width:min(94%,475px);max-height:92%;padding:16px}dialog::backdrop{background:#10272bcc}h2,p{margin:5px 0 12px}h2{font-size:23px}dialog button,dialog a,input,select{width:100%;margin:6px 0;border:1px solid #0002}dialog button,dialog a{min-height:62px;font-size:21px}dialog .row button{width:auto;min-height:48px}#body{margin-top:10px}#body svg{width:44px}#body img{width:75px;height:75px;object-fit:cover;border-radius:18px}#body img.bag{width:100%;height:180px;object-fit:contain}small{display:block;font-size:16px}label{display:block;margin:8px 0}details{background:#efece3;padding:10px;border-radius:15px;margin:10px 0}summary{padding:8px;font-weight:bold;cursor:pointer}audio{width:100%}textarea{width:100%;height:90px;font:inherit}#note:not(:empty){position:fixed;bottom:0;left:0;right:0;background:#fff3bb;color:#513412;text-align:center;padding:8px}#error{color:#99152a}button:disabled{opacity:.65}.meal{justify-content:flex-start;text-align:left}.meal b{margin-left:auto}#body button.tall{min-height:100px} @media(max-height:560px){nav{gap:8px}nav button{font-size:20px}header{margin-bottom:4px;height:48px}}
-.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.people a{flex-direction:column;margin:0;padding:6px;color:#164984;overflow-wrap:anywhere;border:3px solid #2465af;font-size:22px}.avatar{display:grid;place-items:center;background:#28599d;color:white;font-size:33px;border-radius:18px;width:64px;height:64px}#body .people img,.people .avatar{width:100%;height:clamp(92px,29vw,145px);object-fit:cover;object-position:50% 35%;border-radius:12px;font-size:52px}.people a:only-child{grid-column:1/-1;max-width:220px;justify-self:center}main{padding-top:max(10px,env(safe-area-inset-top));padding-bottom:max(14px,env(safe-area-inset-bottom))}dialog{max-height:88vh;overflow:auto}dialog:not([open]){display:none}#body .people img{height:clamp(88px,27vw,137px)}button:focus-visible,a:focus-visible{outline:4px solid #163836}#body .people a{overflow:hidden} @media(max-height:480px){main{min-height:390px}nav button{font-size:18px}nav svg{max-height:70px}} </style><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png"></head><body><div id="boot" role="status" style="position:fixed;bottom:5%;background:#fff3cc;color:#482b14;padding:16px;left:5%;right:5%;border:3px solid #ad6814;border-radius:18px;z-index:10">ยิ้มได้ 2.3 · ปุ่มยังไม่พร้อมใช้งาน หากข้อความนี้ไม่หาย ให้เปิดลิงก์ใน Safari และตรวจว่าเปิด JavaScript อยู่</div><main><header><div class="logo" id="logo"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="41" fill="#ffdf65"/><path d="M25 42q6-13 13 0m24 0q6-13 13 0M32 58q18 27 36 0" stroke="#343124" stroke-width="6"/><path stroke="#f28954" stroke-width="8" d="M19 53h6m50 0h6"/></svg>ยิ้มได้</div><time id="clock">V2.3</time><button disabled onclick="settings()" id="gear" aria-label="ตั้งค่าสำหรับครอบครัว"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#254743" stroke-width="9"><path d="M13 26h74M13 72h74"/><circle cx="36" cy="26" r="12" fill="white"/><circle cx="64" cy="72" r="12" fill="white"/></g></svg></button></header><nav id="grid"><button disabled class="green" onclick="go(0)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="41" fill="#ffdf65"/><path d="M25 42q6-13 13 0m24 0q6-13 13 0M32 58q18 27 36 0" stroke="#343124" stroke-width="6"/><path stroke="#f28954" stroke-width="8" d="M19 53h6m50 0h6"/></svg>สบายดี</button><button disabled class="blue" onclick="go(1)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="white" d="M16 12q-13 9 0 36 12 26 41 39 21 8 31-4l4-11q1-5-5-8L69 55q-5-2-10 5l-5 6Q38 58 32 43l9-8q4-4 0-11L32 9q-4-5-16 3Z"/><path d="M57 12q27 4 31 32M56 27q13 2 16 17" stroke="#a7e9ff" stroke-width="7"/></svg>โทรหาลูก</button><button disabled class="orange" onclick="go(2)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(36 50 50)"><rect x="28" y="4" width="44" height="92" rx="22" fill="white"/><path d="M28 51V26a22 22 0 0 1 44 0v25" fill="#cc3544"/><path d="M39 36V25q0-6 6-9" stroke="#ffb7a2" stroke-width="6"/></g><circle cx="76" cy="73" r="19" fill="#fff9db" stroke="#ad661d" stroke-width="3"/><path d="M65 83l22-20" stroke="#d1b679" stroke-width="4"/></svg>กินยา</button><button disabled class="purple" onclick="go(3)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="31" y="6" width="38" height="57" rx="19" fill="white"/><path stroke="#dfccff" stroke-width="7" d="M18 44a32 32 0 0 0 64 0M50 76v14M34 91h32"/><path d="M34 27h9m-9 12h9" stroke="#ad8ae9" stroke-width="5"/></svg>พูดกับแอป</button><button disabled class="yellow" onclick="go(4)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 35h15l27-22v74L25 65H10Z" fill="#253a42"/><path d="M65 34q14 16 0 32M77 19q26 31 0 62" stroke="#253a42" stroke-width="8"/></svg>ฟังเสียง</button><button disabled class="red" onclick="go(5)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff" d="M13 87v-7q0-5 6-5h62q6 0 6 5v7ZM24 69V48a26 26 0 0 1 52 0v21Z"/><path d="M50 36v13m0 10v.3" stroke="#c52e41" stroke-width="8"/><path stroke="#ffe191" stroke-width="7" d="M50 5v7M10 21l7 7m66 0 7-7M6 52h7m74 0h7"/></svg>ขอให้ช่วย</button></nav></main>
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.people a{flex-direction:column;margin:0;padding:6px;color:#164984;overflow-wrap:anywhere;border:3px solid #2465af;font-size:22px}.avatar{display:grid;place-items:center;background:#28599d;color:white;font-size:33px;border-radius:18px;width:64px;height:64px}#body .people img,.people .avatar{width:100%;height:clamp(92px,29vw,145px);object-fit:cover;object-position:50% 35%;border-radius:12px;font-size:52px}.people a:only-child{grid-column:1/-1;max-width:220px;justify-self:center}main{padding-top:max(10px,env(safe-area-inset-top));padding-bottom:max(14px,env(safe-area-inset-bottom))}dialog{max-height:88vh;overflow:auto}dialog:not([open]){display:none}#body .people img{height:clamp(88px,27vw,137px)}button:focus-visible,a:focus-visible{outline:4px solid #163836}#body .people a{overflow:hidden} @media(max-height:480px){main{min-height:390px}nav button{font-size:18px}nav svg{max-height:70px}} 
+#body .tools{display:flex;gap:7px}#body .tools button{font-size:18px;min-height:52px;flex:1;padding:6px}
+.entry{border-top:1px solid #c2d6d2;padding:10px 0}.entry .row{justify-content:flex-start;overflow-wrap:anywhere}
+.entry strong{font-size:21px}#body .entry img{width:62px;height:62px}
+#body .danger{color:#9c1929;background:#fff1ee}#body .callnow{min-height:96px;overflow-wrap:anywhere}
+#body .callnow img{width:80px;height:80px}#body .callnow b{font-size:23px}
+#body .callnow small{color:white}#body .step{background:#d8eaff;color:#174b83}
+#body .step img{height:50px;width:50px}#body .status{background:#e3efeb;border-radius:14px;padding:10px;overflow-wrap:anywhere;margin:6px 0}
+#body textarea{border:2px solid #81aaa1;border-radius:12px;padding:10px;height:104px}
+#body a[aria-disabled=true]{opacity:.5;pointer-events:none}#body .sub{font-size:17px;min-height:50px}#body button svg{flex-shrink:0}
+#body .fix{background:#ffe2b9;color:#61370b}#error:empty{display:none}
+</style><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png"></head><body><div id="boot" role="status" style="position:fixed;bottom:5%;background:#fff3cc;color:#482b14;padding:16px;left:5%;right:5%;border:3px solid #ad6814;border-radius:18px;z-index:10">ยิ้มได้ 2.4 · ปุ่มยังไม่พร้อมใช้งาน หากข้อความนี้ไม่หาย ให้เปิดลิงก์ใน Safari และตรวจว่าเปิด JavaScript อยู่</div><main><header><div class="logo" id="logo"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="41" fill="#ffdf65"/><path d="M25 42q6-13 13 0m24 0q6-13 13 0M32 58q18 27 36 0" stroke="#343124" stroke-width="6"/><path stroke="#f28954" stroke-width="8" d="M19 53h6m50 0h6"/></svg>ยิ้มได้</div><time id="clock">V2.4</time><button disabled onclick="settings()" id="gear" aria-label="ตั้งค่าสำหรับครอบครัว"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#254743" stroke-width="9"><path d="M13 26h74M13 72h74"/><circle cx="36" cy="26" r="12" fill="white"/><circle cx="64" cy="72" r="12" fill="white"/></g></svg></button></header><nav id="grid"><button disabled class="green" onclick="go(0)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="41" fill="#ffdf65"/><path d="M25 42q6-13 13 0m24 0q6-13 13 0M32 58q18 27 36 0" stroke="#343124" stroke-width="6"/><path stroke="#f28954" stroke-width="8" d="M19 53h6m50 0h6"/></svg>สบายดี</button><button disabled class="blue" onclick="go(1)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="white" d="M16 12q-13 9 0 36 12 26 41 39 21 8 31-4l4-11q1-5-5-8L69 55q-5-2-10 5l-5 6Q38 58 32 43l9-8q4-4 0-11L32 9q-4-5-16 3Z"/><path d="M57 12q27 4 31 32M56 27q13 2 16 17" stroke="#a7e9ff" stroke-width="7"/></svg>โทรหาลูก</button><button disabled class="orange" onclick="go(2)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(36 50 50)"><rect x="28" y="4" width="44" height="92" rx="22" fill="white"/><path d="M28 51V26a22 22 0 0 1 44 0v25" fill="#cc3544"/><path d="M39 36V25q0-6 6-9" stroke="#ffb7a2" stroke-width="6"/></g><circle cx="76" cy="73" r="19" fill="#fff9db" stroke="#ad661d" stroke-width="3"/><path d="M65 83l22-20" stroke="#d1b679" stroke-width="4"/></svg>กินยา</button><button disabled class="purple" onclick="go(3)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="31" y="6" width="38" height="57" rx="19" fill="white"/><path stroke="#dfccff" stroke-width="7" d="M18 44a32 32 0 0 0 64 0M50 76v14M34 91h32"/><path d="M34 27h9m-9 12h9" stroke="#ad8ae9" stroke-width="5"/></svg>พูดกับแอป</button><button disabled class="yellow" onclick="go(4)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 35h15l27-22v74L25 65H10Z" fill="#253a42"/><path d="M65 34q14 16 0 32M77 19q26 31 0 62" stroke="#253a42" stroke-width="8"/></svg>ฟังเสียง</button><button disabled class="red" onclick="go(5)"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff" d="M13 87v-7q0-5 6-5h62q6 0 6 5v7ZM24 69V48a26 26 0 0 1 52 0v21Z"/><path d="M50 36v13m0 10v.3" stroke="#c52e41" stroke-width="8"/><path stroke="#ffe191" stroke-width="7" d="M50 5v7M10 21l7 7m66 0 7-7M6 52h7m74 0h7"/></svg>ขอให้ช่วย</button></nav></main>
 <aside id="note" role="status"></aside><dialog id="box"><div class="row"><h2 id="title"></h2><button onclick="closeBox()">✕ ปิด</button></div><p role="alert" id="error"></p><div id="body"></div></dialog>
 <script>
-(function(){var b=document.getElementById('boot');window.addEventListener('error',function(e){if(!b.hidden)b.textContent='ยิ้มได้ 2.3 · เปิดแอปไม่สำเร็จ บรรทัด '+(e.lineno||'?')+' กรุณาส่งภาพหน้าจอให้คนในบ้าน'});})();
+(function(){var b=document.getElementById('boot');window.addEventListener('error',function(e){if(!b.hidden)b.textContent='ยิ้มได้ 2.4 · เปิดแอปไม่สำเร็จ บรรทัด '+(e.lineno||'?')+' กรุณาส่งภาพหน้าจอให้คนในบ้าน'});})();
 </script><script>
 const $=id=>document.getElementById(id),box=$('box'),body=$('body'),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const art={
@@ -21,75 +32,211 @@ evening:'<path d="M76 76A40 40 0 1 1 43 9Q23 72 76 76" fill="#614492"/><path d="
 }
 function icon(k){return '<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">'+art[k]+'</svg>'}
 $('logo').innerHTML=icon('smile')+'ยิ้มได้';$('gear').innerHTML=icon('gear')
-let d={name:'บุ๊ง',tel:'',day:'',at:'',med:{},times:['','',''],seen:[]},audio,recognizer,rec,stream,now,day,mode='',timer,token=0
+let d={name:'',tel:'',day:'',at:'',med:{},times:['','',''],seen:[]},audio,recognizer,rec,stream,now,day,mode='',timer,token=0
 try{Object.assign(d,JSON.parse(localStorage.yimdai2||'{}'))}catch{}
 function warn(s){let e=box.open?$('error'):$('note');e.textContent=s;clearTimeout(timer);timer=setTimeout(()=>e.textContent='',7000)}
 function save(){try{localStorage.yimdai2=JSON.stringify(d);return true}catch{warn('บันทึกไม่ได้ กรุณาตรวจพื้นที่ว่างและสิทธิ์ในเบราว์เซอร์');return false}}
-function stop(){token++;if(rec&&rec.state==='recording')rec.stop();stream?.getTracks().forEach(t=>t.stop());stream=null;if(audio)audio.pause();if(recognizer){recognizer.onend=recognizer.onerror=recognizer.onresult=null;recognizer.abort();recognizer=null}window.speechSynthesis?.cancel()}
-function closeBox(){stop();if(box.close)box.close();else box.removeAttribute('open');body.innerHTML='';mode=''}
+function stopMedia(){token++;if(rec&&rec.state==='recording')rec.stop();stream?.getTracks().forEach(t=>t.stop());stream=null;if(audio)audio.pause();if(recognizer){recognizer.onend=recognizer.onerror=recognizer.onresult=null;try{recognizer.abort()}catch{}recognizer=null}window.speechSynthesis?.cancel()}
+function closeBox(){stopMedia();if(box.close)box.close();else box.removeAttribute('open');body.innerHTML='';mode=''}
 box.oncancel=e=>{e.preventDefault();closeBox()}
-function show(t,h,m=''){stop();mode=m;$('title').textContent=t;$('error').textContent='';body.innerHTML=h;if(!box.open){if(box.showModal)box.showModal();else{box.setAttribute('open','');box.style.cssText='position:fixed;top:5%;z-index:5;box-shadow:0 0 0 100vmax #0009'}};box.scrollTop=0}
-function speak(s){if(!window.speechSynthesis){warn('เครื่องนี้ไม่มีเสียงอ่าน');return false}speechSynthesis.cancel();let a=new SpeechSynthesisUtterance(s);a.lang='th-TH';a.rate=.83;a.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))warn('เปิดเสียงไม่ได้ ลองตรวจเสียงภาษาไทยในเครื่อง')};speechSynthesis.speak(a);return true}
-const labels=['สบายดี','โทรหาลูก','กินยา','พูดกับแอป','ฟังเสียง','ขอให้ช่วย'],colors=['green','blue','orange','purple','yellow','red'],icons=['smile','phone','pill','mic','sound','sos'],meals=['เช้า','กลางวัน','เย็น'],sky=['morning','sun','evening'],intro='สวัสดีม้า ถ้าสบายดี กดหน้ายิ้มสีเขียว โทรหาลูกกดหูโทรศัพท์สีฟ้า เรื่องยา กดเม็ดยาสีส้ม พูดกับแอปกดไมค์สีม่วง ฟังอีกครั้งกดลำโพงสีเหลือง ขอให้ช่วยกดไฟสีแดง'
+function show(t,h,m=''){stopMedia();mode=m;$('title').textContent=t;$('error').textContent='';body.innerHTML=h;if(!box.open){if(box.showModal)box.showModal();else{box.setAttribute('open','');box.style.cssText='position:fixed;top:5%;z-index:5;box-shadow:0 0 0 100vmax #0009'}};box.scrollTop=0}
+
+let speechJob=null
+function soundStatus(s){let e=$('soundState');if(e)e.textContent=s;else if(s.includes('ไม่ได้')&&mode!=='sos')warn(s)}
+function speak(s){
+ const api=window.speechSynthesis,id=token
+ function failed(){if(id===token)soundStatus('อ่านเสียงไม่ได้ ลองเปิดเสียง เพิ่มระดับเสียงสื่อ หรือเลือกฟังเสียงที่ครอบครัวอัดไว้')}
+ if(!api||!window.SpeechSynthesisUtterance){failed();return false}
+ try{
+ if(api.speaking||api.pending)api.cancel()
+ if(api.paused)api.resume()
+ let u=speechJob=new SpeechSynthesisUtterance(s);u.lang='th-TH';u.rate=.86;u.volume=1
+ let voices=api.getVoices?.()||[],thai=voices.filter(v=>/^th[-_]|^th$/i.test(v.lang)),v=thai.find(v=>v.localService)||thai[0];if(v)u.voice=v
+ let started=false
+ u.onstart=()=>{started=true;if(id===token)soundStatus('กำลังอ่านออกเสียง…')}
+ u.onend=()=>{started=true;if(id===token&&speechJob===u)soundStatus('อ่านจบแล้ว')}
+ u.onerror=e=>{started=true;if(speechJob===u&&!['interrupted','canceled'].includes(e.error))failed()}
+ api.speak(u);setTimeout(()=>{if(!started&&speechJob===u)failed()},4500);return true
+ }catch{failed();return false}
+}
+const labels=['สบายดี','โทรหาลูก','กินยา','พูดกับแอป','ฟังเสียง','ขอให้ช่วย'],colors=['green','blue','orange','purple','yellow','red'],icons=['smile','phone','pill','mic','sound','sos'],meals=['เช้า','กลางวัน','เย็น'],sky=['morning','sun','evening'],intro='สวัสดีค่ะ ถ้าสบายดี กดหน้ายิ้มสีเขียว โทรหาลูกกดหูโทรศัพท์สีฟ้า เรื่องยา กดเม็ดยาสีส้ม พูดกับแอปกดไมค์สีม่วง ฟังอีกครั้งกดลำโพงสีเหลือง ขอให้ช่วยกดไฟสีแดง'
+
 function render(){
 $('grid').innerHTML=labels.map((l,i)=>'<button class="'+colors[i]+'" onclick="go('+i+')">'+icon(icons[i])+(i===0&&d.at?'<span class="mark">✓</span>': '')+l+'</button>').join('')}
-function go(i){stop();tick(true);[checkin,contacts,medicine,listen,readDay,sos][i]()}
+function go(i){stopMedia();tick(true);[checkin,contacts,medicine,listen,readDay,sos][i]()}
 function tick(){let x=new Date();now=x.toTimeString().slice(0,5);$('clock').textContent=now
 if(day!==x.toDateString()){day=x.toDateString();if(day!==d.day){if(mode==='med'||mode==='ok')closeBox();Object.assign(d,{day,at:'',med:{},seen:[]});save()}render()}
 if(document.hidden||box.open||arguments[0]===true)return
 let i=d.times.findIndex((v,i)=>v===now&&!d.med[i]&&!d.seen.includes(i));if(i>=0){d.seen.push(i);save();meal(i)}}
-function readDay(){if(d.voice){audio=new Audio(d.voice);audio.play().catch(()=>speak(intro))}else speak(intro)}
-function checkin(){if(!d.at){d.at=now;if(!save())d.at='';render()}show('ม้าสบายดี', '<div style="text-align:center">'+icon('smile')+'<p>'+(d.at?'บันทึกในเครื่องแล้ว '+d.at+' น.':'บันทึกไม่ได้')+'</p>ยังไม่ได้ส่งให้ลูก</div>'+share('ม้าสบายดี ❤️ '+new Date().toLocaleDateString('th-TH')+' '+(d.at||now)+' น.'),'ok');speak((d.at?'บันทึกแล้ว':'บันทึกไม่ได้')+' ยังไม่ได้ส่งให้ลูก ถ้าจะบอกลูก ให้เลือกคนในไลน์แล้วกดส่ง')}
+
+function readDay(){
+show('ฟังเสียง','<div id="soundState" class="status" role="status">กำลังเปิดเสียง…</div>'+(d.voice?'<button class="yellow" onclick="playFamily()">▶ ฟังเสียงครอบครัว</button>':'')+'<button class="yellow" onclick="playIntro()">'+icon('sound')+'ฟังวิธีใช้</button><button onclick="testTone()">♫ ลองเสียงเครื่อง</button><button onclick="stopMedia();soundStatus(\'หยุดแล้ว\')">■ หยุดเสียง</button><small>ถ้าไม่ได้ยิน ให้เพิ่มเสียงสื่อ ตรวจโหมดปิดเสียงและหูฟัง Bluetooth</small>')
+ if(d.voice)playFamily();else playIntro()
+}
+function playIntro(){stopMedia();soundStatus('กำลังเปิดเสียง…');speak(intro)}
+function playFamily(){
+ stopMedia();let id=token
+ let fail=()=>{if(token===id)soundStatus('เล่นเสียงที่อัดไม่ได้ ลองกดฟังวิธีใช้ หรืออัดเสียงใหม่')}
+ try{let a=audio=new Audio(d.voice);a.onplaying=()=>{if(id===token)soundStatus('กำลังเล่นเสียงครอบครัว')};a.onended=()=>{if(id===token)soundStatus('เล่นจบแล้ว')};a.onerror=fail;a.play()?.catch(fail)}catch{fail()}
+}
+async function testTone(){stopMedia();try{let C=window.AudioContext||window.webkitAudioContext,c=new C(),o=c.createOscillator(),g=c.createGain();g.gain.value=.08;o.connect(g);g.connect(c.destination);await c.resume();o.start();o.stop(c.currentTime+.38);o.onended=()=>c.close();soundStatus('ทดสอบเสียงสั้นหนึ่งครั้ง ถ้าได้ยินเฉพาะเสียงนี้ ให้ลองอัดเสียงครอบครัวแทนเสียงอ่าน')}catch{soundStatus('ทดสอบเสียงไม่ได้ ตรวจระดับเสียงและเปิดใน Safari หรือ Chrome')}}
+
+function checkin(){if(!d.at){d.at=now;if(!save())d.at='';render()}show('วันนี้สบายดี', '<div style="text-align:center">'+icon('smile')+'<p>'+(d.at?'บันทึกในเครื่องแล้ว '+d.at+' น.':'บันทึกไม่ได้')+'</p>ยังไม่ได้ส่งให้ลูก</div>'+share('วันนี้สบายดี ❤️ '+new Date().toLocaleDateString('th-TH')+' '+(d.at||now)+' น.'),'ok');speak((d.at?'บันทึกแล้ว':'บันทึกไม่ได้')+' ยังไม่ได้ส่งให้ลูก ถ้าจะบอกลูก ให้เลือกคนในไลน์แล้วกดส่ง')}
 const validNumber=t=>/^(0\d{8,9}|\+[1-9]\d{7,14})$/.test(t)
 if(!Array.isArray(d.family))d.family=validNumber(d.tel)?[{name:d.name,tel:d.tel,pic:d.pic||''}]:[]
 function face(p,i){return p.pic?'<img src="'+p.pic+'" alt="">':'<span class="avatar" style="background:'+['#28599d','#74449f','#006d5f','#ad3a40','#905019','#404585'][i%6]+'">'+(i+1)+'</span>'}
-function dial(){let p=d.family[mainIndex()];return p?'<a class="blue tall" href="tel:'+p.tel+'">'+face(p,mainIndex())+'โทรหา'+esc(p.name)+'</a>'+(d.family.length>1?'<button onclick="contacts()">เลือกลูกคนอื่น</button>':''):'<button class="blue" onclick="manage()">เพิ่มเบอร์ลูกก่อน</button>'}
+
+function ordered(){
+let a=d.family,order=Array.isArray(d.order)?d.order:[d.mainPhone]
+return [...new Set([...order,...a.map(p=>p.tel)])].map(t=>a.find(p=>p.tel===t)).filter(Boolean)
+}
+function dial(){return '<button class="blue" onclick="manage()">＋ เพิ่มรายชื่อ</button>'}
+
 function contacts(){let a=d.family;if(!a.length){show('โทรหาลูก','<p>ยังไม่มีเบอร์โทร ให้คนในบ้านเพิ่มรูปและเบอร์ก่อนนะ</p>'+dial());speak('ยังไม่มีเบอร์โทร ให้ลูกใส่เบอร์ก่อนนะ');return}
-show('โทรหาใครดี','<div class="people">'+a.map((p,i)=>'<a href="tel:'+p.tel+'" aria-label="โทรหา'+esc(p.name)+'">'+face(p,i)+'<span>☎ '+esc(p.name)+'</span></a>').join('')+'</div><button onclick="closeBox()">⌂ กลับหน้าหลัก</button>')
-speak('ม้าจะโทรหาใคร กดรูปคนนั้นได้เลย '+a.map((p,i)=>'คนที่ '+(i+1)+' '+p.name).join(' '))}
-function manage(){show('รายชื่อลูก','<small>★ คือเบอร์หลักในปุ่มขอให้ช่วย แตะชื่อเพื่อแก้ไขหรือเปลี่ยนเบอร์หลัก</small>'+d.family.map((p,i)=>'<button onclick="person('+i+')">'+face(p,i)+'<span>'+esc(p.name)+(i===mainIndex()?' ★':'')+'<small>'+p.tel+'</small></span></button>').join('')+'<button class="blue" onclick="person(-1)">+ เพิ่มลูก</button><button onclick="contacts()">ดูหน้าที่ม้าใช้</button>')}
-function person(i){let p=d.family[i]||{name:d.family.length?'':'บุ๊ง',tel:'',pic:''};show(i<0?'เพิ่มลูก':'แก้ไขรายชื่อ','<label>ชื่อเล่น<input id="who" maxlength="16" value="'+esc(p.name)+'"></label><label>เบอร์โทร<input id="tel" type="tel" value="'+p.tel+'"></label><label>รูปที่ม้าจำได้ '+(p.pic?face(p,i):'')+'<input type="file" id="portrait" accept="image/*"></label><button id="commit" class="green" onclick="savePerson('+i+')">บันทึก</button>'+(i>=0&&i!==mainIndex()?'<button onclick="primary('+i+')">ตั้งเป็นเบอร์หลัก SOS</button>':'')+'<button onclick="manage()">ย้อนกลับ</button>'+(i>=0?'<button onclick="dropPerson('+i+')">ลบรายชื่อนี้</button>':''),'editPerson')}
-function commitFamily(a,primary=d.mainPhone){let old=d.family,prev=d.mainPhone;d.family=a;d.mainPhone=primary;if(!save()){d.family=old;d.mainPhone=prev;return}manage()}
-function mainIndex(){return Math.max(0,d.family.findIndex(p=>p.tel===d.mainPhone))}
-function primary(i){let prev=d.mainPhone;d.mainPhone=d.family[i].tel;if(save())manage();else d.mainPhone=prev}
-function dropPerson(i){let isMain=i===mainIndex();if(!confirm('ลบ '+d.family[i].name+' หรือไม่'+(isMain&&d.family.length>1?' ระบบจะใช้คนแรกที่เหลือเป็นเบอร์หลัก SOS':'')))return;let a=d.family.filter((_,j)=>i!==j);commitFamily(a,isMain?(a[0]?.tel||''):d.mainPhone)}
+show('โทรหาใครดี','<div class="people">'+a.map((p,i)=>'<a href="tel:'+p.tel+'" aria-label="โทรหา'+esc(p.name)+'">'+face(p,i)+'<span>☎ '+esc(p.name)+'</span></a>').join('')+'</div><button onclick="closeBox()">⌂ กลับหน้าหลัก</button><button class="sub" onclick="manage()">แก้ไขหรือลบรายชื่อ</button>')
+speak('จะโทรหาใคร กดรูปคนนั้นได้เลย '+a.map((p,i)=>'คนที่ '+(i+1)+' '+p.name).join(' '))}
+
+function manage(){let list=ordered()
+show('รายชื่อและลำดับ SOS','<small>เบอร์ 1 แสดงก่อนเสมอ ใช้ปุ่มเลื่อนขึ้นลงเพื่อจัดลำดับ SOS รูปในหน้าโทรปกติจะอยู่ตามลำดับที่เพิ่ม</small><button class="blue" onclick="person(-1)">＋ เพิ่มรายชื่อ</button>'+list.map((p,j)=>{
+let i=d.family.indexOf(p)
+return '<div class="entry"><div class="row">'+face(p,i)+'<div><strong>'+(j+1)+'. '+esc(p.name)+'</strong><small>'+p.tel+'</small></div></div><div class="tools"><button class="step" onclick="person('+i+')">แก้ไข</button><button class="danger" onclick="dropPerson('+i+')">ลบ</button></div>'+(list.length>1?'<div class="tools"><button '+(!j?'disabled':'')+' onclick="moveSOS('+j+',-1)">↑ เลื่อนขึ้น</button><button '+(j===list.length-1?'disabled':'')+' onclick="moveSOS('+j+',1)">↓ เลื่อนลง</button></div>':'')+'</div>'}).join('')+'<button onclick="settings()">กลับตั้งค่า</button>')}
+function moveSOS(j,by){let a=ordered().map(p=>p.tel);if(!a[j+by])return;[a[j],a[j+by]]=[a[j+by],a[j]];let y=box.scrollTop;commitFamily(d.family,a);box.scrollTop=y}
+
+function person(i){let p=d.family[i]||{name:'',tel:'',pic:''};show(i<0?'เพิ่มลูก':'แก้ไขรายชื่อ','<label>ชื่อเล่น<input id="who" maxlength="16" value="'+esc(p.name)+'"></label><label>เบอร์โทร<input id="tel" type="tel" value="'+p.tel+'"></label><label>รูปที่จำได้ง่าย '+(p.pic?face(p,i):'')+'<input type="file" id="portrait" accept="image/*"></label><button id="commit" class="green" onclick="savePerson('+i+')">บันทึก</button>'+'<button onclick="manage()">ย้อนกลับ</button>'+(i>=0?'<button onclick="dropPerson('+i+')">ลบรายชื่อนี้</button>':''),'editPerson')}
+
+function commitFamily(a,order){let old=[d.family,d.order,d.mainPhone];d.family=a;d.order=order;d.mainPhone=order[0]||'';if(!save()){[d.family,d.order,d.mainPhone]=old;return false}manage();return true}
+function mainIndex(){return d.family.indexOf(ordered()[0])}
+
+function dropPerson(i){let p=d.family[i],list=ordered().filter(q=>q!==p);if(!confirm('ลบ '+p.name+' เบอร์ '+p.tel+' ออกจากแอปและ SOS หรือไม่'+(i===mainIndex()?(list.length?' เบอร์แรกจะเป็น '+list[0].name:' จะไม่มีเบอร์ SOS เหลืออยู่'):'')))return;commitFamily(d.family.filter(q=>q!==p),list.map(q=>q.tel))}
 async function savePerson(i){let name=$('who').value.trim(),tel=$('tel').value.replace(/[ ()-]/g,''),f=$('portrait').files[0],btn=$('commit')
 if(!name||!validNumber(tel))return warn('ตรวจชื่อและเบอร์โทรอีกครั้ง')
 if(d.family.some((p,j)=>j!==i&&p.tel===tel))return warn('มีเบอร์นี้แล้ว')
 let pic=d.family[i]?.pic||''
 if(f){btn.disabled=true;let u=URL.createObjectURL(f);try{let img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=no;img.src=u});let c=document.createElement('canvas'),k=Math.min(1,480/Math.max(img.width,img.height));c.width=img.width*k;c.height=img.height*k;c.getContext('2d').drawImage(img,0,0,c.width,c.height);pic=c.toDataURL('image/jpeg',.8)}catch{btn.disabled=false;return warn('อ่านรูปไม่ได้ ลองเลือกรูป JPEG')}finally{URL.revokeObjectURL(u)}if(!btn.isConnected)return}
-let a=d.family.slice();a[i<0?a.length:i]={name,tel,pic};btn.disabled=false;commitFamily(a,i===mainIndex()||!d.family.length?tel:d.mainPhone)}
+let a=d.family.slice();a[i<0?a.length:i]={name,tel,pic};btn.disabled=false;let order=ordered().map(q=>q===d.family[i]?tel:q.tel);if(i<0)order.push(tel);commitFamily(a,order)}
 
-function medicine(){show('บันทึกการกินยา',meals.map((n,i)=>'<button class="meal" onclick="meal('+i+')">'+icon(sky[i])+'มื้อ'+n+'<b>'+(d.med[i]?'✓ '+d.med[i]:d.times[i])+'</b></button>').join('')+'<small>เครื่องหมาย ✓ แสดงเวลาที่กดยืนยัน ช่องว่างหมายถึงยังไม่มีบันทึก</small>','med');speak('เลือกมื้อเช้า กลางวัน หรือเย็น ถ้าไม่แน่ใจว่ากินยาไปแล้วหรือยัง ให้โทรถามลูกก่อน')}
-function meal(i){let done=d.med[i],s=done?'มื้อนี้บันทึกไว้แล้ว เวลา '+done+' นาฬิกา':'ถ้าม้ากินยามื้อนี้แล้ว กดถูกสีเขียว ถ้าไม่แน่ใจ กดโทรศัพท์สีฟ้าเพื่อถามลูกก่อน'
-show('ยามื้อ'+meals[i],(d['bag'+i]?'<img class="bag" alt="ซองยาที่ครอบครัวตั้งไว้" src="'+d['bag'+i]+'">':'')+(done?'<h2>✓ ยืนยันแล้ว '+done+' น.</h2>':'<p>กินยามื้อนี้แล้วหรือยัง</p><button class="green tall" onclick="confirmMeal('+i+')">✓ กินแล้ว</button>')+'<button class="blue" onclick="contacts()">'+icon('phone')+'ถามลูก</button><button onclick="medicine()">กลับไปเลือกมื้อ</button>','med');speak('มื้อ'+meals[i]+' '+s)}
-function confirmMeal(i){if(d.med[i])return meal(i);show('ยืนยันมื้อ'+meals[i],'<button class="green tall" onclick="recordMeal('+i+')">✓ กินแล้วจริง ๆ</button><button onclick="medicine()">✕ ย้อนกลับ</button>','med');speak('ม้ากินยามื้อ'+meals[i]+'แล้วใช่ไหม ถ้าใช่ กดสีเขียวอีกครั้ง')}
+function medicine(){show('บันทึกการกินยา',meals.map((n,i)=>'<button class="meal" onclick="meal('+i+')">'+icon(sky[i])+'มื้อ'+n+'<b>'+(d.med[i]?'✓ '+d.med[i]:d.times[i])+'</b></button>').join('')+'<small>✓ คือเวลาที่บันทึก แตะมื้อที่มี ✓ เพื่อแก้ไข ระบบเริ่มวันใหม่ตามวันที่ในเครื่อง</small>','med');speak('เลือกมื้อเช้า กลางวัน หรือเย็น ถ้าไม่แน่ใจว่ากินยาไปแล้วหรือยัง ให้โทรถามลูกก่อน')}
+function meal(i){let done=d.med[i],s=done?'มื้อนี้บันทึกไว้แล้ว เวลา '+done+' นาฬิกา ถ้ากดผิด ให้กดลูกศรสีส้มเพื่อแก้ไข':'ถ้ากินยามื้อนี้แล้ว กดถูกสีเขียว ถ้าไม่แน่ใจ กดโทรศัพท์สีฟ้าเพื่อถามลูกก่อน'
+show('ยามื้อ'+meals[i],(d['bag'+i]?'<img class="bag" alt="ซองยาที่ครอบครัวตั้งไว้" src="'+d['bag'+i]+'">':'')+(done?'<h2>✓ ยืนยันแล้ว '+done+' น.</h2><button class="fix" onclick="fixMeal('+i+')">↶ กดผิด / แก้เวลา</button>':'<p>กินยามื้อนี้แล้วหรือยัง</p><button class="green tall" onclick="confirmMeal('+i+')">✓ กินแล้ว</button>')+'<button class="blue" onclick="contacts()">'+icon('phone')+'ถามลูก</button><button onclick="medicine()">กลับไปเลือกมื้อ</button>','med');speak('มื้อ'+meals[i]+' '+s)}
+function confirmMeal(i){if(d.med[i])return meal(i);show('ยืนยันมื้อ'+meals[i],'<button class="green tall" onclick="recordMeal('+i+')">✓ กินแล้วจริง ๆ</button><button onclick="medicine()">✕ ย้อนกลับ</button>','med');speak('กินยามื้อ'+meals[i]+'แล้วใช่ไหม ถ้าใช่ กดสีเขียวอีกครั้ง')}
 function recordMeal(i){now=new Date().toTimeString().slice(0,5);if(day!==new Date().toDateString())return closeBox();if(!d.med[i]){d.med[i]=new Date().toTimeString().slice(0,5);if(!save()){delete d.med[i];return}}meal(i)}
 
+
+function fixMeal(i){
+ if(!d.med[i])return medicine()
+ show('แก้ไขมื้อ'+meals[i],'<p>บันทึกไว้ '+d.med[i]+' น.</p><button class="fix" onclick="correctMeal('+i+',true)">↶ ยกเลิกที่กดผิด</button><label>เปลี่ยนเวลาที่บันทึก<input type="time" id="newTime" value="'+d.med[i]+'"></label><button class="green" onclick="correctMeal('+i+',false)">✓ บันทึกเวลาใหม่</button><button onclick="meal('+i+')">กลับ</button>','med')
+ speak('ถ้ากดผิดมื้อ ให้กดปุ่มลูกศรย้อนกลับสีส้ม แล้วกดยืนยัน')
+}
+function correctMeal(i,undo){
+ if(day!==new Date().toDateString()||!d.med[i]){closeBox();tick(true);return}
+ let t=undo?'':$('newTime').value
+ if(!undo&&(!t||t>new Date().toTimeString().slice(0,5)))return warn('เลือกเวลาในวันนี้ที่ผ่านไปแล้ว')
+ if(undo){show('ยกเลิกมื้อ'+meals[i]+'?', '<p>จะลบเฉพาะเครื่องหมายที่กดไว้วันนี้ เวลา '+d.med[i]+' น.</p><button class="fix" onclick="writeFix('+i+')">↶ ยืนยันยกเลิก</button><button class="blue" onclick="meal('+i+')">เก็บไว้เหมือนเดิม</button>','med');speak('ยกเลิกเฉพาะบันทึกมื้อ'+meals[i]+' ถ้าไม่แน่ใจ ให้ถามคนในบ้านก่อน');return}
+ writeFix(i,t)
+}
+function writeFix(i,t){
+ if(day!==new Date().toDateString()||!d.med[i]){closeBox();tick(true);return}
+ let prev=d.med[i];if(t)d.med[i]=t;else delete d.med[i]
+ if(!save()){d.med[i]=prev;return}medicine()
+}
 function share(msg){return '<a class="green" target="_blank" rel="noopener noreferrer" href="https://line.me/R/share?text='+encodeURIComponent(msg)+'">เลือกผู้รับใน LINE แล้วกดส่ง</a><textarea readonly onclick="this.select()" aria-label="ข้อความสำหรับคัดลอก">'+esc(msg)+'</textarea><small>ถ้าเปิด LINE ไม่ได้ ให้แตะข้อความค้างเพื่อคัดลอกไปส่งเอง</small>'}
-function sos(){show('ขอความช่วยเหลือ',dial()+'<button class="red" onclick="locate(this)">อนุญาตให้หาพิกัดม้า</button><p id="geo" role="status">ยังไม่ได้ส่งข้อความหรือตำแหน่ง</p><div id="send">'+share('ม้าต้องการความช่วยเหลือ โทรกลับหาม้าด้วย')+'</div>');speak('ยังไม่ได้แจ้งใคร '+(d.family.length?'กดสีฟ้าเพื่อโทรหา'+d.family[mainIndex()].name:'ยังไม่มีเบอร์โทร')+' กดสีแดงเพื่อหาพิกัด')}
-function locate(b){let el=$('geo'),fail=()=>{el.textContent='หาพิกัดไม่ได้ โทรหรือส่งข้อความโดยไม่แนบพิกัดได้';b.disabled=false};b.disabled=true;el.textContent='กำลังหาพิกัด รอได้ไม่เกิน 12 วินาที';if(!navigator.geolocation)return fail();navigator.geolocation.getCurrentPosition(({coords:c})=>{if(!el.isConnected)return;el.textContent='ตำแหน่งโดยประมาณ ±'+Math.ceil(c.accuracy)+' เมตร ยังไม่ได้ส่ง';$('send').innerHTML=share('ม้าต้องการความช่วยเหลือ โทรกลับด้วย ตำแหน่งโดยประมาณ '+new Date().toTimeString().slice(0,5)+' น. https://maps.google.com/?q='+c.latitude+','+c.longitude);b.disabled=false},fail,{timeout:12000,enableHighAccuracy:true})}
+
+let point='',defaultSOS='ต้องการความช่วยเหลือ กรุณาโทรกลับด้วย'
+function sos(){
+ point=''
+ show('ขอความช่วยเหลือ','<div id="callList"></div><button id="gpsBtn" class="red" onclick="locate(this)">◎ หาพิกัดของฉัน</button><div class="status" id="geo" role="status">ยังไม่ได้แจ้งใคร</div><a id="sendLine" class="green" target="_blank" rel="noopener noreferrer">เลือกคนใน LINE แล้วกดส่ง</a><label>ข้อความขอความช่วยเหลือ<textarea maxlength="400" id="draft" oninput="syncLine()">'+esc(d.sosText||defaultSOS)+'</textarea></label><button class="sub" onclick="saveSOS()">จำข้อความนี้ไว้ใช้ครั้งต่อไป</button><p id="savedMsg" role="status"></p><button class="sub" onclick="manage()">ตั้งลำดับและแก้ไขรายชื่อ</button>','sos')
+ syncLine();selectSOS(0)
+}
+function selectSOS(k){
+ let list=ordered(),p=list[k],next=list[(k+1)%list.length]
+
+ $('callList').innerHTML=p?'<a class="blue callnow" href="tel:'+p.tel+'">'+face(p,d.family.indexOf(p))+'<span><b>☎ โทรหา'+esc(p.name)+'</b><small>'+p.tel+' · '+(k+1)+' / '+list.length+'</small></span></a>'+(list.length>1?'<button class="step" onclick="selectSOS('+(k+1)%list.length+')">'+(next.pic?face(next,d.family.indexOf(next)):'')+'คนถัดไป · '+esc(next.name)+'</button>':''):dial()
+ 
+ speak(p?'กดสีฟ้าเพื่อโทรหา'+p.name+(list.length>1?' ถ้าไม่รับ ให้กดคนถัดไป':''):'ยังไม่มีเบอร์โทร ให้ครอบครัวเพิ่มรายชื่อ')
+}
+function syncLine(){
+ let txt=$('draft').value.trim(),a=$('sendLine')
+ a.setAttribute('aria-disabled',String(!txt))
+ if(!txt){a.removeAttribute('href');a.textContent='ใส่ข้อความก่อนส่ง';return}
+ a.href='https://line.me/R/share?text='+encodeURIComponent(txt+point)
+ a.textContent=point?'ส่งพร้อมพิกัดทาง LINE':'ส่งเฉพาะข้อความทาง LINE'
+}
+function saveSOS(){
+ let txt=$('draft').value.trim(),old=d.sosText
+ if(!txt)return warn('กรุณาใส่ข้อความ')
+ d.sosText=txt;if(!save()){d.sosText=old;return}
+ $('savedMsg').textContent='บันทึกข้อความแล้ว ไม่เก็บพิกัด'
+}
+function locate(b){
+ let el=$('geo'),finished=false,limit
+ point='';syncLine()
+ function finish(message,voice){
+ if(finished||!el.isConnected)return;finished=true;clearTimeout(limit);b.disabled=false;b.textContent='◎ หาพิกัดอีกครั้ง';el.textContent=message;syncLine();speak(voice||message)}
+ function fail(e){
+ let reasons={1:'ไม่ได้รับสิทธิ์ตำแหน่ง เปิดสิทธิ์ตำแหน่งของเว็บไซต์ในเบราว์เซอร์และบริการตำแหน่งของเครื่อง แล้วลองใหม่',2:'ยังระบุตำแหน่งไม่ได้ ลองไปจุดที่รับสัญญาณได้',3:'หาพิกัดไม่ทัน ลองอีกครั้ง'}
+ finish((reasons[e?.code]||'เครื่องนี้ยังหาพิกัดไม่ได้')+' ยังโทรหรือส่งข้อความได้','ยังหาพิกัดไม่ได้ กดสีฟ้าเพื่อโทร หรือสีเขียวเพื่อส่งข้อความ')}
+ b.disabled=true;b.textContent='กำลังหาพิกัด…';el.textContent='กดอนุญาตตำแหน่งหากเครื่องถาม ยังไม่ได้ส่งให้ใคร'
+ if(!window.isSecureContext||!navigator.geolocation)return finish('กรุณาเปิดลิงก์ HTTPS ใน Safari หรือ Chrome เพื่อหาพิกัด')
+ limit=setTimeout(()=>fail({code:3}),17000)
+ try{navigator.geolocation.getCurrentPosition(({coords:c})=>{
+ if(finished||!el.isConnected)return
+ point='\nตำแหน่งโดยประมาณ เวลา '+new Date().toTimeString().slice(0,5)+' น. https://maps.google.com/?q='+c.latitude+','+c.longitude
+ finish('พบพิกัดแล้ว ±'+Math.ceil(c.accuracy)+' เมตร ยังไม่ได้ส่ง กดสีเขียว เลือกผู้รับ แล้วกดส่งใน LINE','พบพิกัดแล้ว กดสีเขียว เลือกคนในไลน์ แล้วกดส่ง')
+ },fail,{timeout:14000,maximumAge:0,enableHighAccuracy:true})}catch(e){fail(e)}
+}
+
 function installInfo(){
 let installed=window.navigator.standalone||window.matchMedia?.('(display-mode: standalone)').matches,local=location.protocol==='file:'
-return '<details><summary>ติดตั้งและตรวจเครื่อง • รุ่น 2.3</summary><p>'+(local?'ไฟล์ทดลอง ใช้ลิงก์ HTTPS เพื่อติดตั้ง':installed?'เปิดจากไอคอนแล้ว':'iPhone เปิดใน Safari กดแชร์ แล้วเพิ่มไปยังหน้าจอโฮม<br>Android เปิดใน Chrome กด ⋮ แล้วเพิ่มลงในหน้าจอหลัก')+'</p><p id="offline">'+offlineText+'</p><small>ตั้งค่าหลังเปิดจากไอคอน ข้อมูลอยู่เฉพาะในเครื่อง หากล้างข้อมูลเว็บไซต์อาจต้องตั้งค่าใหม่</small><button onclick="speak(intro)">ลองฟังเสียงไทย</button></details>'}
+return '<details><summary>ติดตั้งและตรวจเครื่อง • รุ่น 2.4</summary><p>'+(local?'ไฟล์ทดลอง ใช้ลิงก์ HTTPS เพื่อติดตั้ง':installed?'เปิดจากไอคอนแล้ว':'iPhone เปิดใน Safari กดแชร์ แล้วเพิ่มไปยังหน้าจอโฮม<br>Android เปิดใน Chrome กด ⋮ แล้วเพิ่มลงในหน้าจอหลัก')+'</p><p id="offline">'+offlineText+'</p><small>ตั้งค่าหลังเปิดจากไอคอน ข้อมูลอยู่เฉพาะในเครื่อง หากล้างข้อมูลเว็บไซต์อาจต้องตั้งค่าใหม่</small><button onclick="speak(intro)">ลองฟังเสียงไทย</button></details>'}
 let offlineText='ยังไม่ได้ยืนยันการเปิดออฟไลน์'
 function settings(){
-show('สำหรับครอบครัว','<small>ตั้งค่าบนเครื่องม้า ข้อมูลและเสียงเก็บในเบราว์เซอร์นี้เท่านั้น</small>'+installInfo()+'<button class="blue" onclick="manage()">รูปและเบอร์โทรของลูก</button><details open><summary>เสียงบุ๊งที่ปุ่มสีเหลือง</summary><p>ลองอัดว่า “ม้า สบายดีไหม ถ้าสบายดีกดหน้ายิ้มสีเขียวให้บุ๊งหน่อยนะ”</p><button id="record" class="purple" onclick="recordVoice()">อัดเสียง ไม่เกิน 20 วินาที</button><label>หรือเลือกไฟล์เสียง<input type="file" accept="audio/*,.m4a" onchange="loadVoice(this.files[0])"></label><div id="sample"></div></details><details><summary>เวลาและรูปซองยา</summary><small>ใช้เวลาที่ครอบครัวกำหนด เตือนในหน้านี้เฉพาะตอนเปิดหน้าหลักอยู่ ตั้งปลุกแยกในนาฬิกา iPhone ด้วย</small>'+meals.map((n,i)=>'<label>มื้อ'+n+'<input type="time" value="'+d.times[i]+'" onchange="d.times['+i+']=this.value;save()"></label>'+picture('bag'+i)).join('')+'</details><button onclick="speak(intro)">ฟังคำแนะนำทั้ง 6 ปุ่ม</button><small>รุ่นทดลอง ไม่มีการแจ้งลูกอัตโนมัติ ปุ่มขอให้ช่วยต้องยืนยันการโทรหรือส่งข้อความเอง</small>','settings');sample()}
+show('สำหรับครอบครัว','<small>ตั้งค่าบนเครื่องนี้ ข้อมูลและเสียงเก็บในเบราว์เซอร์นี้เท่านั้น</small>'+installInfo()+'<button class="blue" onclick="manage()">รายชื่อ รูป เบอร์โทร และลำดับ SOS</button><details open><summary>เสียงครอบครัวที่ปุ่มสีเหลือง</summary><p>ลองอัดว่า “วันนี้สบายดีไหม ถ้าสบายดีกดหน้ายิ้มสีเขียวหน่อยนะ”</p><button id="record" class="purple" onclick="recordVoice()">อัดเสียง ไม่เกิน 20 วินาที</button><label>หรือเลือกไฟล์เสียง<input type="file" accept="audio/*,.m4a" onchange="loadVoice(this.files[0])"></label><div id="sample"></div></details><details><summary>เวลาและรูปซองยา</summary><small>ใช้เวลาที่ครอบครัวกำหนด เตือนในหน้านี้เฉพาะตอนเปิดหน้าหลักอยู่ ตั้งปลุกแยกในนาฬิกา iPhone ด้วย</small>'+meals.map((n,i)=>'<label>มื้อ'+n+'<input type="time" value="'+d.times[i]+'" onchange="d.times['+i+']=this.value;save()"></label>'+picture('bag'+i)).join('')+'</details><button onclick="speak(intro)">ฟังคำแนะนำทั้ง 6 ปุ่ม</button><small>รุ่นทดลอง ไม่มีการแจ้งลูกอัตโนมัติ ปุ่มขอให้ช่วยต้องยืนยันการโทรหรือส่งข้อความเอง</small>','settings');sample()}
 
 function picture(k){return '<div id="'+k+'">'+(d[k]?'<img alt="รูปที่เลือก" src="'+d[k]+'">':'')+'<input aria-label="เลือกรูป" type="file" accept="image/*" onchange="photo(this.files[0],\''+k+'\')"></div>'}
 function photo(f,k){if(!f)return;let img=new Image(),u=URL.createObjectURL(f);img.onload=()=>{URL.revokeObjectURL(u);let c=document.createElement('canvas'),scale=Math.min(1,650/Math.max(img.width,img.height));c.width=img.width*scale;c.height=img.height*scale;c.getContext('2d').drawImage(img,0,0,c.width,c.height);let old=d[k];d[k]=c.toDataURL('image/jpeg',.78);if(!save())d[k]=old;if($(k))$(k).outerHTML=picture(k)};img.onerror=()=>{URL.revokeObjectURL(u);warn('เปิดรูปไม่ได้ ลองใช้รูป JPEG')};img.src=u}
 function sample(){if($('sample'))$('sample').innerHTML=d.voice?'<audio controls src="'+d.voice+'"></audio><button onclick="removeVoice()">กลับไปใช้เสียงอ่านของเครื่อง</button>':'<small>ตอนนี้ปุ่มสีเหลืองอ่านคำแนะนำทั้ง 6 ปุ่ม</small>'}
 function removeVoice(){if(confirm('ลบเสียงที่อัดไว้หรือไม่')){delete d.voice;save();sample()}}
 function loadVoice(f){if(!f)return;if(f.size>1500000||!f.size)return warn('ใช้ไฟล์เสียงไม่เกิน 1.5 MB');let r=new FileReader();r.onload=()=>{let old=d.voice;d.voice=r.result;if(!save())d.voice=old;sample()};r.readAsDataURL(f)}
-async function recordVoice(){let b=$('record');if(rec?.state==='recording'){rec.stop();return}if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return warn('อัดโดยตรงไม่ได้ ลองเลือกไฟล์จากเสียงบันทึกของ iPhone');stop();let id=token;b.disabled=true;try{let s=await navigator.mediaDevices.getUserMedia({audio:true});if(id!==token){s.getTracks().forEach(t=>t.stop());return}stream=s;let r=rec=new MediaRecorder(s),chunks=[];r.ondataavailable=e=>chunks.push(e.data);r.onstop=()=>{s.getTracks().forEach(t=>t.stop());if(token!==id)return;b.textContent='อัดเสียงใหม่';loadVoice(new Blob(chunks,{type:r.mimeType||'audio/mp4'}))};r.start();b.disabled=false;b.textContent='■ หยุดและบันทึก';setTimeout(()=>{if(r.state==='recording')r.stop()},20000)}catch{stop();b.disabled=false;warn('เปิดไมค์ไม่ได้ เลือกไฟล์เสียงแทนได้')}}
-function listen(){show('พูดกับแอป','<p id="heard">พูดว่า “โทรหาลูก” “กินยา” “สบายดี” “กี่โมงแล้ว” หรือ “ช่วยด้วย”</p><button class="purple tall" onclick="startVoice()">'+icon('mic')+'เริ่มพูด</button><small>เครื่องอาจส่งเสียงไปแปลงเป็นข้อความผ่านอินเทอร์เน็ต</small>');speak('กดไมค์อีกครั้งแล้วพูด เช่น โทรหาลูก หรือ กินยา')}
-function startVoice(){stop();let R=window.SpeechRecognition||window.webkitSpeechRecognition,h=$('heard');function fail(){h.textContent='ฟังไม่ได้ ใช้ปุ่มหน้าหลักได้เลย';speak(h.textContent)}if(!R)return fail();try{let r=recognizer=new R;r.lang='th-TH';h.textContent='กำลังฟัง…';r.onerror=fail;r.onend=()=>{if(h.textContent==='กำลังฟัง…')fail()};r.onresult=e=>{let s=e.results[0][0].transcript;if(/ช่วย|ฉุกเฉิน|ไม่สบาย/.test(s))sos();else if(/โทร/.test(s))contacts();else if(/ยา/.test(s))medicine();else if(/สบายดี/.test(s)){show('สบายดีไหม','<button class="green" onclick="checkin()">'+icon('smile')+'สบายดี</button>');speak('กดหน้ายิ้มเพื่อยืนยัน')}else if(/โมง|เวลา/.test(s)){h.textContent='ตอนนี้ '+now+' น.';speak(h.textContent)}else fail()};r.start()}catch{fail()}}
+async function recordVoice(){let b=$('record');if(rec?.state==='recording'){rec.stop();return}if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return warn('อัดโดยตรงไม่ได้ ลองเลือกไฟล์จากเสียงบันทึกของ iPhone');stopMedia();let id=token;b.disabled=true;try{let s=await navigator.mediaDevices.getUserMedia({audio:true});if(id!==token){s.getTracks().forEach(t=>t.stop());return}stream=s;let r=rec=new MediaRecorder(s),chunks=[];r.ondataavailable=e=>chunks.push(e.data);r.onstop=()=>{s.getTracks().forEach(t=>t.stop());if(token!==id)return;b.textContent='อัดเสียงใหม่';loadVoice(new Blob(chunks,{type:r.mimeType||'audio/mp4'}))};r.start();b.disabled=false;b.textContent='■ หยุดและบันทึก';setTimeout(()=>{if(r.state==='recording')r.stop()},20000)}catch{stopMedia();b.disabled=false;warn('เปิดไมค์ไม่ได้ เลือกไฟล์เสียงแทนได้')}}
+
+function listen(){
+ show('พูดกับแอป','<div class="status" id="heard" role="status">แตะไมค์แล้วพูด “โทรหาลูก” “กินยา” “สบายดี” “กี่โมงแล้ว” หรือ “ช่วยด้วย”</div><button id="startMic" class="purple tall" onclick="startVoice()">'+icon('mic')+'เริ่มพูด</button><small>เครื่องอาจประมวลผลเสียงผ่านอินเทอร์เน็ต</small><button class="blue" onclick="contacts()">☎ โทรหาลูก</button><button class="red" onclick="sos()">ขอให้ช่วย</button>','listen')
+ if(window.SpeechRecognition||window.webkitSpeechRecognition)startVoice();else micFail('unsupported')
+}
+function micFail(code){
+ let m={unsupported:'เบราว์เซอร์นี้ไม่รองรับคำสั่งเสียง ลองเปิดใน Safari หรือ Chrome', 'not-allowed':'เปิดสิทธิ์ไมโครโฟนและการรู้จำเสียงในเครื่องและเว็บไซต์ แล้วลองใหม่','service-not-allowed':'เครื่องไม่อนุญาตบริการรู้จำเสียง ลองเปิดใน Safari หรือ Chrome','no-speech':'ไม่ได้ยินเสียง ลองกดไมค์แล้วพูดชัด ๆ อีกครั้ง',network:'ตรวจอินเทอร์เน็ตและบริการรู้จำเสียง', 'audio-capture':'เข้าถึงไมค์ไม่ได้ ตรวจสิทธิ์หรือปิดแอปที่กำลังใช้ไมค์','language-not-supported':'เครื่องยังไม่รองรับการรู้จำเสียงภาษาไทย'}
+ if(mode!=='listen')return
+ $('heard').textContent=m[code]||'เริ่มฟังไม่ได้ ลองกดไมค์อีกครั้งหรือใช้ปุ่มแทน'
+ $('startMic').disabled=false;$('startMic').innerHTML=icon('mic')+'ลองอีกครั้ง'
+}
+function startVoice(){
+ stopMedia()
+ let R=window.SpeechRecognition||window.webkitSpeechRecognition,h=$('heard'),b=$('startMic')
+ if(!R)return micFail('unsupported')
+ try{
+ let r=recognizer=new R,active=true;r.lang='th-TH';r.interimResults=false;r.continuous=false
+ function end(){if(!active||recognizer!==r)return false;active=false;b.disabled=false;b.innerHTML=icon('mic')+'พูดอีกครั้ง';return true}
+ b.disabled=true;b.textContent='กำลังเปิดไมค์…';h.textContent='ถ้าเครื่องถาม ให้กดอนุญาตใช้ไมค์'
+ r.onstart=()=>{if(active&&recognizer===r){b.textContent='กำลังฟัง…';h.textContent='พูดได้เลย'}}
+ r.onerror=e=>{if(end())micFail(e.error)}
+ r.onend=()=>{if(end())micFail('no-speech')}
+ r.onresult=e=>{if(!end())return;let s=e.results[0][0].transcript
+ if(/ช่วย|ฉุกเฉิน|ไม่สบาย/.test(s))sos()
+ else if(/โทร/.test(s))contacts()
+ else if(/ยา/.test(s))medicine()
+ else if(/สบายดี/.test(s)){show('สบายดีไหม','<button class="green" onclick="checkin()">'+icon('smile')+'สบายดี</button>');speak('กดหน้ายิ้มเพื่อยืนยัน')}
+ else if(/โมง|เวลา/.test(s)){h.textContent='ตอนนี้ '+now+' น.';speak(h.textContent)}
+ else h.textContent='ได้ยินว่า “'+s+'” ลองใหม่ เช่น โทรหาลูก'}
+ r.start();setTimeout(()=>{if(end()){try{r.abort()}catch{}micFail('no-speech')}},18000)
+ }catch(e){micFail(e.name==='NotAllowedError'?'not-allowed':'unknown')}
+}
+
 function resize(){if(window.innerHeight>200)document.querySelector("main").style.height=window.innerHeight+"px"}
 resize();window.onresize=resize;tick();$("gear").disabled=false;$("boot").hidden=true;setInterval(tick,1000);document.onvisibilitychange=tick;window.onpageshow=()=>{resize();tick()}
 
 if('serviceWorker' in navigator&&window.isSecureContext){
 navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(async()=>{
-let cache=await caches.open('yimdai-2.3-'+location.pathname.replace(/index[.]html$/,''))
+let cache=await caches.open('yimdai-2.4-'+location.pathname.replace(/index[.]html$/,''))
 if(await cache.match('./index.html'))offlineText='บันทึกหน้าหลักไว้เปิดออฟไลน์แล้ว การส่ง LINE ยังต้องใช้อินเทอร์เน็ต'
 if($('offline'))$('offline').textContent=offlineText
 }).catch(()=>{offlineText='ยังเปิดออฟไลน์ไม่ได้'})
